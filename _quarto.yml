@@ -3,17 +3,17 @@ project:
   output-dir: docs
   resources:
     - .nojekyll
-    - images/author/Bakti.png
+    - images/author/Nadia.JPEG
     - epub-reader.html
     - assets/epub-reader.js
 
 book:
-  title: "Quarto Template"
-  author: "Bakti Siregar, M.Sc."
+  title: "Praktikum Statistika"
+  author: "Nadia Savaira Rizqin"
   date: today
   description: "Deskripsi singkat tentang buku"
-  cover-image: images/Cover.png
-  repo-url: https://github.com/pakardata1/ebook-template-quarto.git
+  cover-image: images/Cover_ebook
+  repo-url: https://github.com/nadiasavairaa15/Quarto_Template.git
   repo-actions: [edit, issue]
   sidebar:
     tools:
@@ -52,7 +52,7 @@ format:
     include-after-body: assets/hover-preview.html
     include-in-header:
       text: |
-        <meta name="author" content="Bakti Siregar, M.Sc.">
+        <meta name="author" content="Nadia Savaira Rizqin">
   pdf:
     documentclass: book
     pdf-engine: xelatex
@@ -61,7 +61,7 @@ format:
     number-sections: true
     toc: true
   epub:
-    cover-image: images/Cover.png
+    cover-image: images/Cover_ebook
 
 execute:
   freeze: auto
