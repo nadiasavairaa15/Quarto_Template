@@ -28,7 +28,7 @@ Penulis
 
 ## Penulis 
 
-![Foto Nadia Savaira Rizqin](images/author/Nadia.JPEG){.author-portrait width=1.5in fig-align="right" fig-pos="H"}
+![Foto Nadia Savaira Rizqin](images/author/nadia.jpeg){.author-portrait width=1.5in fig-align="right" fig-pos="H"}
 
 **[Nadia Savaira Rizqin](https://www.linkedin.com/in/nadia-savaira-rizqin-2332a140a/?isSelfProfile=true)**Data Science enthusiast. First year Data Science student at  Institut Teknologi Sains Bandung. Passionate about exploring the world of data, technology,and artificial intelligent. Currently learning how to transform raw data into meaningful insights, solve problems through analytical thinking, and discover how data can create real-world impact. Always curious, always learning, and always looking for new ideas to turn numbers into something meaningful.**
 
